@@ -1,6 +1,6 @@
 {
   "name": "alternaradio-web",
-  "version": "3.0.13",
+  "version": "3.0.14",
   "description": "Alterna Radio FM 88.1 - Web player y sitio",
   "main": "server.js",
   "scripts": {
